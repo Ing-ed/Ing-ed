@@ -8,11 +8,11 @@
 
 <p align="center">
   <strong>Electronic Engineer & Full-Stack / IoT Software Developer</strong><br>
-  Building end-to-end software, connected hardware systems, and practical workflow tools.
+  Building end-to-end software, connected hardware systems, practical workflow tools, and AI-assisted solutions.
 </p>
 
 ## About Me
-I'm an Electronic Engineer focused on full-stack web applications, mobile tools, desktop utilities, and IoT systems. I like turning messy or manual workflows into reliable software—bridging interfaces, APIs, databases, and connected devices when needed.
+I'm an Electronic Engineer focused on full-stack web applications, mobile tools, desktop utilities, IoT systems, and applied AI workflows. I like turning messy or manual workflows into reliable software—bridging interfaces, APIs, databases, and connected devices when needed.
 
 ## Featured Solutions
 
@@ -26,7 +26,12 @@ Internal productivity suite built and used daily to eliminate repetitive documen
 - **Problem:** Multi-step manual document workflows slowed down routine tasks and increased the chance of human error.
 - **Solution:** Created a connected workflow combining a mobile-friendly signing web page, a **Chrome extension** for automated signature insertion and file downloads, and a **desktop application** to assemble recipients, attachments, and emails in one step.
 
-### 3. ChatSelf — Guided Journaling Mobile App *(In Testing)*
+### 3. Employee Expense & Per Diem Validation App *(In Progress)*
+AI-assisted workflow built as part of a Forward Deployed Engineer program to extract data from receipt and invoice images and cross-check expenses against company policies.
+- **Problem:** Reviewing employee receipts and travel/expense claims manually is slow, error-prone, and hard to audit consistently against internal rules.
+- **Solution:** Building a pipeline that extracts structured fields from receipt/invoice images and uses **RAG** and **LLM** workflows to validate submitted expenses against company policy guidelines.
+
+### 4. ChatSelf — Guided Journaling Mobile App *(In Testing)*
 Cross-platform mobile application built with **React Native** and **Expo** for structured self-reflection and guided personal notes, currently in Google Play testing.
 
 ### Additional Projects
@@ -36,6 +41,7 @@ Cross-platform mobile application built with **React Native** and **Expo** for s
 ## Tech Stack
 - **Frontend & Mobile:** JavaScript, TypeScript, ReactJS, React Native (Expo), HTML5, CSS3
 - **Backend & Databases:** Node.js, Express, Python, C#, Java, MongoDB, SQL
+- **AI & Data:** RAG, LLM Workflows
 - **Embedded & IoT:** C/C++, ESP32, ESP8266, MQTT
 - **Tools:** Git, GitHub, VS Code
 
