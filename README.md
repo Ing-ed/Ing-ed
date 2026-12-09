@@ -1,54 +1,45 @@
 <div align="center">
-  <img src="https://github.com/Mo-Alsehli/Mo-Alsehli/assets/98949843/7b841857-16fb-422d-9297-be42e3eaf3a9" height = 100px  />
+  <img src="https://github.com/Mo-Alsehli/Mo-Alsehli/assets/98949843/7b841857-16fb-422d-9297-be42e3eaf3a9" height="100px" />
 </div>
-<h1 align="center"> 
-  Hello there, I'm Emiliano,<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> 
+
+<h1 align="center">
+  Hi, I'm Emiliano <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 </h1>
-<h2>🧑‍💻 About me.</h2>
 
+<p align="center">
+  <strong>Electronic Engineer & Full-Stack / IoT Software Developer</strong><br>
+  Building end-to-end software, connected hardware systems, and practical workflow tools.
+</p>
 
-I'm a **freelance full-stack developer** and **electronics engineer**, focused in embedded systems and web apps.
-I developed many tools for increase my work productivity and currently, I'm looking for a job that allows me improve my programming skills and become part of a work team
+## About Me
+I'm an Electronic Engineer focused on full-stack web applications, mobile tools, desktop utilities, and IoT systems. I like turning messy or manual workflows into reliable software—bridging interfaces, APIs, databases, and connected devices when needed.
 
-<p>find all my projects <a href="https://portafolio-ed.vercel.app" target="_blank">here</a></p>
+## Featured Solutions
 
-My most recently project is an **IoT** platform, I developed completely alone.
-- it has a **NodeJS** server for user and device register on a **MongoDB** database, currently I'm migrating it to an **SQL** database.
-- also has a **ReactJS** front-end for allow user control and manage devices
-- I developed too different firmwares for IoT devices using **ESP32** and **ESP8266** MCU's and **MQTT protocol** for ligth control, temperature control and door opening.
-- Mini demo -> <https://smarthomefe-git-demo-emiliano-dovichis-projects.vercel.app/>.
+### 1. Remote Smoke Sensor Monitoring & IoT Platform *(Flagship)*
+End-to-end monitoring system built for a real-world facility deployment to track smoke sensors, device health, and connectivity status in real time.
+- **Problem:** Distributed smoke sensors and site devices lacked centralized real-time monitoring, timely alerts, and visibility into offline/connection drops.
+- **Solution:** Built an integrated system combining **ESP32** firmware over **MQTT**, a backend service, **MongoDB** and **SQL** databases, and a **ReactJS** dashboard with visual/audio alerts for sensor triggers and connection losses.
 
-## 📫 How to reach me?
-<div align="center">
-  <a href="https://linkedin.com/in/emiliano-dovichi">
-    <img width="50px" src="img/linkedin.png">
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&to=emidovichi@gmail.com">
-    <img width="50px" src="img/gmail.png">
-  </a>
-</div>
-  
-## \<\\\> Languages & tools.
-<!-- <div display="flex">
-  <div display="flex" flex-direction="column"> -->
+### 2. Daily Workflow Automation Suite (Desktop + Chrome Extension + Web)
+Internal productivity suite built and used daily to eliminate repetitive document signing, file handling, and email dispatch steps.
+- **Problem:** Multi-step manual document workflows slowed down routine tasks and increased the chance of human error.
+- **Solution:** Created a connected workflow combining a mobile-friendly signing web page, a **Chrome extension** for automated signature insertion and file downloads, and a **desktop application** to assemble recipients, attachments, and emails in one step.
 
-- 🖥️&nbsp;&nbsp;<img src="img/python.png" width="20px">   Python &nbsp;&nbsp;<img src="img/js.png" width="20px">   JavaScript  &nbsp;&nbsp;<img src="img/Cs.png" width="20px">   C# &nbsp;&nbsp;<img src="img/Cpp.png" width ="20px">  C++  &nbsp;&nbsp;<img src="img/C.png" width="20px">  C
-- ⚙️&nbsp;&nbsp;<img src="img/git.png" width="20px">Git &nbsp;&nbsp; <img src="img/github.png" width="20px">GitHub &nbsp;&nbsp; <img src="img/vscode.png" width="20px"> Visual Studio Code
+### 3. ChatSelf — Guided Journaling Mobile App *(In Testing)*
+Cross-platform mobile application built with **React Native** and **Expo** for structured self-reflection and guided personal notes, currently in Google Play testing.
 
+### Additional Projects
+- **Universal Wi-Fi Electrical Controller & Differential Temperature Controller:** Hardware + web/mobile control systems for scheduled load switching, remote access, and multi-mode thermal control.
+- **Web & 3D Projects:** Responsive web apps (ReactJS, Node.js, Express) and an interactive 3D game in Unity/C#.
 
-<!-- </div>
-</div> -->
-<!--
-special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tech Stack
+- **Frontend & Mobile:** JavaScript, TypeScript, ReactJS, React Native (Expo), HTML5, CSS3
+- **Backend & Databases:** Node.js, Express, Python, C#, Java, MongoDB, SQL
+- **Embedded & IoT:** C/C++, ESP32, ESP8266, MQTT
+- **Tools:** Git, GitHub, VS Code
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- **Portfolio:** [portafolio-ed.vercel.app](https://portafolio-ed.vercel.app)
+- **LinkedIn:** [linkedin.com/in/emiliano-dovichi](https://linkedin.com/in/emiliano-dovichi)
+- **Email:** [emidovichi@gmail.com](https://mail.google.com/mail/?view=cm&to=emidovichi@gmail.com&su=Hello%2C%20I%20saw%20your%20resume)
