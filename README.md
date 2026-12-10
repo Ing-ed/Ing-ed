@@ -26,10 +26,14 @@ Internal productivity suite built and used daily to eliminate repetitive documen
 - **Problem:** Multi-step manual document workflows slowed down routine tasks and increased the chance of human error.
 - **Solution:** Created a connected workflow combining a mobile-friendly signing web page, a **Chrome extension** for automated signature insertion and file downloads, and a **desktop application** to assemble recipients, attachments, and emails in one step.
 
-### 3. Employee Expense & Per Diem Validation App *(In Progress)*
-AI-assisted workflow built as part of a Forward Deployed Engineer program to extract data from receipt and invoice images and cross-check expenses against company policies.
-- **Problem:** Reviewing employee receipts and travel/expense claims manually is slow, error-prone, and hard to audit consistently against internal rules.
-- **Solution:** Building a pipeline that extracts structured fields from receipt/invoice images and uses **RAG** and **LLM** workflows to validate submitted expenses against company policy guidelines.
+### 3. Expense Receipt Extractor & Policy Validator
+Python pipeline for structured expense extraction and policy compliance checks from receipt images and PDFs using **Pydantic**, **OpenAI structured outputs**, and **ChromaDB**.
+
+- **Multimodal Extraction:** Parses receipt images (`OpenCV`) and PDF documents (`PyPDF2`) into validated schemas (`Salida`) with latency and token tracking.
+- **RAG Policy Validation:** Retrieves relevant sections from company expense rules (`ChromaDB` + `text-embedding-3-small`) to output an automated approval, rejection, or review decision (`Validator`).
+- **Status:** In active development (Forward Deployed Engineer program).
+
+[GitHub Repository](https://github.com/Ing-ed/FDE-Dovichi_Emiliano)
 
 ### 4. ChatSelf
 Offline-first mobile notes and journal app built with **React Native**, **Expo**, and **JavaScript**, structured around a chat-style timeline for text and photos.
