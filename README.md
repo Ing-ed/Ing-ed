@@ -31,8 +31,14 @@ AI-assisted workflow built as part of a Forward Deployed Engineer program to ext
 - **Problem:** Reviewing employee receipts and travel/expense claims manually is slow, error-prone, and hard to audit consistently against internal rules.
 - **Solution:** Building a pipeline that extracts structured fields from receipt/invoice images and uses **RAG** and **LLM** workflows to validate submitted expenses against company policy guidelines.
 
-### 4. ChatSelf — Guided Journaling Mobile App *(In Testing)*
-Cross-platform mobile application built with **React Native** and **Expo** for structured self-reflection and guided personal notes, currently in Google Play testing.
+### 4. ChatSelf
+Offline-first mobile notes and journal app built with **React Native**, **Expo**, and **JavaScript**, structured around a chat-style timeline for text and photos.
+
+- **Local persistence:** Saves entries, photos, and settings on-device via `expo-file-system`.
+- **Portable `.chs` format:** Exports entries with Base64-encoded images and supports re-importing via file picker or deep links.
+- **Status:** Active personal project / in testing.
+
+[GitHub Repository](https://github.com/Ing-ed/ChatSelf)
 
 ### Additional Projects
 - **Universal Wi-Fi Electrical Controller & Differential Temperature Controller:** Hardware + web/mobile control systems for scheduled load switching, remote access, and multi-mode thermal control.
